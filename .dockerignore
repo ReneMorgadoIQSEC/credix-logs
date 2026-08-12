@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+data
+.git
+.env
+*.sqlite
+*.sqlite-journal
+*.md
+.prettierrc
+eslint.config.mjs
+test

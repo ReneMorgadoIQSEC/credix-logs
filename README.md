@@ -28,6 +28,14 @@ npm install
 npm run start:dev
 ```
 
+## Railway
+
+El `Dockerfile` compila `sqlite3` en la misma imagen Linux del runtime (evita el error de `GLIBC`).
+
+Variables en Railway: `AUTH_TOKEN`, `PORT` (Railway suele inyectarlo), y opcionalmente `DATABASE_PATH=/data/logs.sqlite`.
+
+Para no perder datos entre deploys, monta un volumen en `/data`.
+
 ## Endpoints
 
 Ambos requieren el header:
